@@ -1,53 +1,78 @@
-
-# Sequelicious
-
-### The SQL Learning Game
-
 <p align="center">
-  <img src="./sequelicious-logo.png" alt="Sequelicious Logo" width="300">
+  <img src="./sequelicious-logo.png" alt="Sequelicious" width="420">
 </p>
 
-**Sequelicious** is an interactive, offline, single-player SQL learning game set at Kestrel & Co, a small homewares retail company.
+<h3 align="center">Learn SQL by running the data at a company that needs you.</h3>
 
-Players work their way through 10 progressive career levels, tackling 60 interactive SQL challenges based on real-world business scenarios.
-
----
-
-## Features
-
-- **10 Career Levels & 60 Real-World SQL Tasks**: Progress from Junior Data Clerk to Chief Data Officer, solving operational queries involving inventory, sales, customer orders, and supply chain management.
-- **In-Browser SQLite Engine**: Powered by WebAssembly, running real SQL queries entirely client-side with zero server calls.
-- **Daily Desk & Check-ups**: Daily three-question operational briefings and periodic mastery check-ups to reinforce learning and maintain streaks.
-- **Live Database Inspector**: Explore the retail database, including tables such as `employees`, `products`, `orders`, `order_items`, `customers`, `inventory`, and `suppliers`.
-- **100% Standalone & Offline**: Delivered as a single self-contained HTML file that can be downloaded and run anywhere with a double-click (`file://`).
+<p align="center">
+  <a href="https://sequelicious.s-collier-au.workers.dev/"><strong>Play now in your browser</strong></a>
+</p>
 
 ---
 
-## Running the App
+## Your first day at Kestrel & Co
 
-1. Download `index.html` from this repository.
-2. Double-click `index.html` or open it in any modern web browser.
-3. No installation, server, or internet connection required!
+Welcome to Kestrel & Co, a small homewares company with big plans and a messy database.
+
+You start as a Junior Data Clerk. The stock counts look wrong. A supplier is running late. Someone in sales wants a list of their best customers by lunchtime. Nobody else knows how to get it, so it is up to you.
+
+Write a query, get an answer, and watch the business run a little better because of it.
+
+```sql
+SELECT * FROM products;
+```
+
+That is your first query. By the end, you will be running the whole data department.
 
 ---
 
-## Project Structure
+## Why I built this
 
-- `index.html` — The self-contained standalone HTML application.
-- `README.md` — Project documentation.
-- `sequelicious-logo.png` — Game logo.
-- `sequelicious-qr-code.png` — QR code for accessing the game.
+I wanted learning SQL to be fun.
+
+I know how a query is put together. SELECT, FROM, WHERE, JOIN. But most courses hand you tidy exercises that look nothing like work. In a real job, nobody gives you a neat question. Someone sends a message asking for the numbers on slow-moving stock, and you have to work out the rest.
+
+So I built an office. Requests come in, and your job is to write the query that answers them.
+
+I also had a selfish reason. I wanted to know how good I really was, and I wanted to keep my skills sharp. If I ever sit across from an interview panel, I want to be ready for whatever SQL question lands on the table. I hope Sequelicious does the same for you.
 
 ---
 
-## Play Sequelicious
+## What you will do
+
+- **Climb 10 career levels.** Go from Junior Data Clerk all the way to Chief Data Officer.
+- **Solve 60 real business problems.** Inventory, sales, orders, customers and suppliers. These are the questions people ask at work every day.
+- **Check in each day.** The Daily Desk gives you three quick questions to keep your skills sharp and your streak alive. Check-ups test what you have learnt along the way.
+- **Poke around the database.** Use the built-in inspector to explore tables like `employees`, `products`, `orders`, `customers`, `inventory` and `suppliers` before you write a line of code.
+
+No lectures. No slides. You learn SQL by using it, one problem at a time.
+
+---
+
+## Play it your way
+
+Sequelicious runs entirely in your browser, using a real SQL engine. Nothing to install, nothing to sign up for, and no data leaves your device.
+
+**Play online:** [sequelicious.s-collier-au.workers.dev](https://sequelicious.s-collier-au.workers.dev/)
+
+**Play offline:** Download `index.html` from this repository and double-click it. That is the whole game in one file, so it works on a plane, on a train, or anywhere else with no signal.
 
 <p align="center">
   <a href="https://sequelicious.s-collier-au.workers.dev/">
-    <img src="./sequelicious-qr-code.png" alt="Scan to play Sequelicious" width="180">
+    <img src="./sequelicious-qr-code.png" alt="Scan to play Sequelicious" width="240">
   </a>
+  <br>
+  <em>On your phone? Scan to start your first day.</em>
 </p>
 
-<p align="center">
-  <strong>Scan the QR code or click it to play Sequelicious</strong>
-</p>
+---
+
+## What is in the repository
+
+- `index.html`: the complete game
+- `sequelicious-logo.png`: the logo
+- `sequelicious-qr-code.png`: the QR code
+
+---
+
+<p align="center"><em>Your desk is ready. The data is waiting.</em></p>
