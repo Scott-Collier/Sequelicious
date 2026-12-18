@@ -1,15 +1,15 @@
 # Sequelicious
-### The SQL Learning Game (Set at Kestrel & Co)
+### The SQL Learning Game 
 
-**Sequelicious** is an interactive, offline-capable single-player SQL learning game set at Kestrel & Co, a small homewares retail company. Players work their way through 10 progressive career levels (60 interactive SQL challenges), daily desks, check-up reviews, and a full live SQLite database inspector.
+**Sequelicious** is an interactive, offline single-player SQL learning game. It is set at Kestrel & Co, a small homewares retail company. Players work their way through 10 progressive career levels over 60 interactive SQL challenges. 
 
 ---
 
 ## Features
 - **10 Career Levels & 60 Real-World SQL Tasks**: From junior data clerk to Chief Data Officer, solving operational queries for inventory, sales, customer orders, and supply chain at Kestrel & Co.
-- **In-Browser SQLite Engine**: Powered by WebAssembly (`sql.js`), running real SQL queries entirely client-side with zero server calls.
+- **In-Browser SQLite Engine**: Powered by WebAssembly, running real SQL queries entirely client-side with zero server calls.
 - **Daily Desk & Check-ups**: Daily 3-question operational briefings and periodic mastery check-ups to reinforce learning and maintain streaks.
-- **Live Database Inspector**: Browse all retail tables (`employees`, `products`, `orders`, `order_items`, `customers`, `inventory`, `suppliers`, etc.) with auto-expanded sample rows and column definitions.
+- **Live Database Inspector**: Browse all retail tables (`employees`, `products`, `orders`, `order_items`, `customers`, `inventory`, `suppliers`, etc.).
 - **100% Standalone & Offline**: Built as a single self-contained HTML file that can be downloaded and run anywhere with a double-click (`file://`).
 
 ---
@@ -22,6 +22,5 @@
 ---
 
 ## Project Structure
-- `index.html` — The 100% self-contained standalone HTML application (UI, CSS, SQLite WebAssembly engine, and game content).
-- `old/` — Original modular development source files (`engine.js`, `content.js`, build scripts) preserved for reference.
+- `index.html` — The self-contained standalone HTML application (UI, CSS, SQLite WebAssembly engine, and game content).
 - `README.md` — Project documentation.
