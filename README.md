@@ -2,7 +2,7 @@
   <img src="./sequelicious-logo.png" alt="Sequelicious" width="420">
 </p>
 
-<h3 align="center">Learn SQL by running the data at a company that needs you.</h3>
+<h3 align="center">A game that lets you Learn SQL in a fun way !</h3>
 
 <p align="center">
   <a href="https://sequelicious.s-collier-au.workers.dev/"><strong>Play now in your browser</strong></a>
@@ -12,17 +12,17 @@
 
 ## Your first day at Kestrel & Co
 
-Welcome to Kestrel & Co, a small homewares company with big plans and a messy database.
+Welcome to the team ! You are in a small homewares company with big plans and a messy database.
 
-You start as a Junior Data Clerk. The stock counts look wrong. A supplier is running late. Someone in sales wants a list of their best customers by lunchtime. Nobody else knows how to get it, so it is up to you.
+You start as a **Junior Data Clerk** and you hit the ground running. People come in to your office and demand information in a specific format. And guess what, it is your job to retrieve it.
 
-Write a query, get an answer, and watch the business run a little better because of it.
+Write a query, and check your answer. Your boss will let you know how you are going.
 
 ```sql
 SELECT * FROM products;
 ```
 
-That is your first query. By the end, you will be running the whole data department.
+This is what your first query is going to look like. By the end of the game, you will be running the whole data department.
 
 ---
 
@@ -34,16 +34,16 @@ I know how a query is put together. SELECT, FROM, WHERE, JOIN. But most courses 
 
 So I built an office. Requests come in, and your job is to write the query that answers them.
 
-I also had a selfish reason. I wanted to know how good I really was, and I wanted to keep my skills sharp. If I ever sit across from an interview panel, I want to be ready for whatever SQL question lands on the table. I hope Sequelicious does the same for you.
+This game was meant to help me maintain my SQL skills and with any luck, to also improve them. The game will tell you what level you are at and will look to guide you if you are struggling with any concepts. 
 
 ---
 
 ## What you will do
 
 - **Climb 10 career levels.** Go from Junior Data Clerk all the way to Chief Data Officer.
-- **Solve 60 real business problems.** Inventory, sales, orders, customers and suppliers. These are the questions people ask at work every day.
-- **Check in each day.** The Daily Desk gives you three quick questions to keep your skills sharp and your streak alive. Check-ups test what you have learnt along the way.
-- **Poke around the database.** Use the built-in inspector to explore tables like `employees`, `products`, `orders`, `customers`, `inventory` and `suppliers` before you write a line of code.
+- **Solve 60 real business problems.** Inventory, sales, orders, customers and suppliers. You will get real life questions, and they want answers.
+- **Check in each day.** The Daily Desk gives you three quick questions to keep your skills sharp and your streak alive. 
+- **Poke around the database.** Use the built-in inspector to explore the database tables before you write a single line of code.
 
 No lectures. No slides. You learn SQL by using it, one problem at a time.
 
