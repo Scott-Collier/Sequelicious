@@ -16,7 +16,7 @@ Players work their way through 10 progressive career levels, tackling 60 interac
 - **In-Browser SQLite Engine**: Powered by WebAssembly, running real SQL queries entirely client-side with zero server calls.
 - **Daily Desk & Check-ups**: Daily three-question operational briefings and periodic mastery check-ups to reinforce learning and maintain streaks.
 - **Live Database Inspector**: Explore the retail database, including tables such as `employees`, `products`, `orders`, `order_items`, `customers`, `inventory`, and `suppliers`.
-- **100% Standalone & Offline**: Delivered as a single self-contained HTML file that can be downloaded and run anywhere with a double-click (`file://`).
+- **100% Standalone & Offline**: Delivered as a single self-contained HTML file that can be downloaded and run anywhere with a double-click.
 
 ---
 
@@ -30,7 +30,7 @@ Players work their way through 10 progressive career levels, tackling 60 interac
 
 ## Project Structure
 
-- `index.html` — The self-contained standalone HTML application (UI, CSS, SQLite WebAssembly engine, and game content).
+- `index.html` — The self-contained standalone HTML application.
 - `README.md` — Project documentation.
 - `sequelicious-logo.png` — Game logo.
 - `sequelicious-qr-code.png` — QR code for accessing the game.
