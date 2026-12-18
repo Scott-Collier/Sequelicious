@@ -2,7 +2,7 @@
   <img src="./sequelicious-logo.png" alt="Sequelicious" width="420">
 </p>
 
-<h3 align="center">A game that lets you Learn SQL in a fun way !</h3>
+<h3 align="center">Learn SQL the fun way.</h3>
 
 <p align="center">
   <a href="https://sequelicious.s-collier-au.workers.dev/"><strong>Play now in your browser</strong></a>
@@ -12,9 +12,9 @@
 
 ## Your first day at Kestrel & Co
 
-Welcome to the team ! You are in a small homewares company with big plans and a messy database.
+Welcome to the team! You are in a small homewares company with big plans and a messy database.
 
-You start as a **Junior Data Clerk** and you hit the ground running. People come in to your office and demand information in a specific format. And guess what, it is your job to retrieve it.
+You start as a **Junior Data Clerk**, and you hit the ground running. People walk into your office and demand information in a specific format. And guess what? It is your job to get it.
 
 Write a query, and check your answer. Your boss will let you know how you are going.
 
@@ -34,15 +34,15 @@ I know how a query is put together. SELECT, FROM, WHERE, JOIN. But most courses 
 
 So I built an office. Requests come in, and your job is to write the query that answers them.
 
-This game was meant to help me maintain my SQL skills and with any luck, to also improve them. The game will tell you what level you are at and will look to guide you if you are struggling with any concepts. 
+I also built it to keep my own SQL skills sharp, and with any luck, to improve them. If I ever face an interview panel, I want to be ready for any SQL question they throw at me. The game tells you what level you are at, and it guides you when a concept trips you up.
 
 ---
 
 ## What you will do
 
 - **Climb 10 career levels.** Go from Junior Data Clerk all the way to Chief Data Officer.
-- **Solve 60 real business problems.** Inventory, sales, orders, customers and suppliers. You will get real life questions, and they want answers.
-- **Check in each day.** The Daily Desk gives you three quick questions to keep your skills sharp and your streak alive. 
+- **Solve 60 real business problems.** Inventory, sales, orders, customers and suppliers. Every question has someone waiting on the answer.
+- **Check in each day.** The Daily Desk gives you three quick questions to keep your skills sharp and your streak alive.
 - **Poke around the database.** Use the built-in inspector to explore the database tables before you write a single line of code.
 
 No lectures. No slides. You learn SQL by using it, one problem at a time.
@@ -72,7 +72,3 @@ Sequelicious runs entirely in your browser, using a real SQL engine. Nothing to 
 - `index.html`: the complete game
 - `sequelicious-logo.png`: the logo
 - `sequelicious-qr-code.png`: the QR code
-
----
-
-<p align="center"><em>Your desk is ready. The data is waiting.</em></p>
